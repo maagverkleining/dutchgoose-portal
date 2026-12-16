@@ -7,7 +7,7 @@ window.__WLS_CATALOG = {
     "Vitaminen op Recept en Flinndal hebben meerdere verpakkingsgroottes; prijs per pil kan daardoor verschillen."
   ],
   "runtimeMeta": {
-    "refreshedAt": "2026-12-16T01:00:13.494Z",
+    "refreshedAt": "2026-12-16T15:54:15.351Z",
     "refreshType": "automatisch",
     "refreshedBy": "daily-github-action"
   },
